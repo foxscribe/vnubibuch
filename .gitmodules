@@ -1,0 +1,3 @@
+[submodule "vnubibuch-backend"]
+	path = vnubibuch-backend
+	url = ssh://git@codeberg.org/foxscribe/vnubibuch-backend.git
